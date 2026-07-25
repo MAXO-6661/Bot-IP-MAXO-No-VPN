@@ -10,7 +10,7 @@ app = Flask(__name__)
 BOT_TOKEN = "8824974778:AAGLwgVzGv4JH3EtuZPw8ox8cNs_N7LOsYw"
 ADMIN_CHAT_ID = "7195511082"
 
-GITHUB_TOKEN = "PUT_YOUR_NEW_GITHUB_TOKEN_HERE"
+GITHUB_TOKEN = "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"
 GITHUB_USERNAME = "MAXO-121"
 GITHUB_REPO = "User-data"
 JSON_FILE_PATH = "User.json"
@@ -131,3 +131,4 @@ def health_check():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+    
